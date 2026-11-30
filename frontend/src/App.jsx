@@ -33,6 +33,13 @@ const ONBOARDING_PROMPT = {
   en: 'Namaskaram! Say your village name and main crop to begin.',
 }
 
+const ONBOARDING_SAMPLE = {
+  te: 'Nenu Guntur nundi, mirchi pantanu',
+  hi: 'Main Nagpur se hoon, kapas ugata hoon',
+  mr: 'Mi Nashik madhun aahe, kanda lavto',
+  en: 'I am from Guntur, I grow chili',
+}
+
 const NOISE_PROMPT = {
   te: 'ఇక్కడ గాలి లేదా శబ్దం ఎక్కువగా ఉంది — దయచేసి మైక్ దగ్గరగా వచ్చి మళ్ళీ చెప్పండి.',
   hi: 'यहाँ हवा या शोर ज़्यादा है — कृपया माइक के पास आकर दोबारा बोलें।',
@@ -364,10 +371,10 @@ export default function App() {
                 Hear Greeting ({LANGUAGES.find((l) => l.code === lang)?.label})
               </button>
               <button
-                onClick={() => runOnboarding('Nenu Guntur nundi, mirchi pantanu')}
+                onClick={() => runOnboarding(ONBOARDING_SAMPLE[lang])}
                 className="w-full py-2.5 px-3 rounded-xl bg-[#15803D] text-white text-xs font-bold"
               >
-                Try Sample: “Nenu Guntur nundi, mirchi pantanu”
+                Try Sample: “{ONBOARDING_SAMPLE[lang]}”
               </button>
             </div>
           </section>
