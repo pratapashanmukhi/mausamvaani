@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MausamVaani — Voice-First Micro-Climate Advisor</title>
+  <style>
+    @page { size: 1280px 720px; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #E5E0D5;
+      color: #1C1917;
+    }
+    .slide {
+      width: 1280px;
+      height: 720px;
+      background: #FAF8F4;
+      margin: 24px auto;
+      padding: 64px 72px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid #D6D0C4;
+      page-break-after: always;
+    }
+    @media print {
+      body { background: #FAF8F4; }
+      .slide { margin: 0; border: none; }
+    }
+    .tag {
+      display: inline-block;
+      background: #DCFCE7;
+      color: #166534;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 56px; font-weight: 800; line-height: 1.1; color: #1C1917; }
+    h2 { font-size: 40px; font-weight: 800; line-height: 1.15; color: #1C1917; margin-bottom: 28px; }
+    p.lead { font-size: 24px; color: #44403C; line-height: 1.45; max-width: 960px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+    .card {
+      background: #FFFFFF;
+      border: 2px solid #E2DDD3;
+      border-radius: 20px;
+      padding: 28px;
+    }
+    .card.red { background: #FEF2F2; border-color: #B91C1C; }
+    .card.green { background: #F0FDF4; border-color: #15803D; }
+    .card h3 { font-size: 22px; font-weight: 800; margin-bottom: 10px; }
+    .card p, .card li { font-size: 18px; color: #44403C; line-height: 1.5; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    .stat { font-size: 44px; font-weight: 800; color: #15803D; margin-bottom: 6px; }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: #78716C;
+      font-weight: 600;
+      border-top: 1px solid #E2DDD3;
+      padding-top: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SLIDE 1: TITLE -->
+  <section class="slide">
+    <div>
+      <span class="tag">Voice-First AgriTech · Micro-Climate Advisor</span>
+      <h1>MausamVaani</h1>
+      <p class="lead" style="margin-top: 20px;">
+        A vernacular, voice-first micro-climate and crop-protection advisor for India’s 120M+ smallholder farmers.
+      </p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Speak Naturally</h3>
+        <p>Telugu, Hindi, Marathi &amp; code-mixed speech (<em>“Mirchi thota ki mandu kottacha?”</em>)</p>
+      </div>
+      <div class="card">
+        <h3>Hyperlocal 12h Check</h3>
+        <p>Village-level rain %, wind speed &amp; humidity checked in seconds.</p>
+      </div>
+      <div class="card green">
+        <h3>Clear GO / WAIT</h3>
+        <p>Spoken answer in the same dialect + high-contrast Red/Green screen.</p>
+      </div>
+    </div>
+    <div class="footer">
+      <span>MausamVaani</span>
+      <span>Slide 1 / 5</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 2: THE PROBLEM -->
+  <section class="slide">
+    <div>
+      <span class="tag">1 · The Problem</span>
+      <h2>Unpredictable rain washes away ₹2,000–₹5,000 of spray in hours.</h2>
+      <div class="grid-2">
+        <div class="card red">
+          <h3>Why Existing Weather Apps Fail Farmers</h3>
+          <ul>
+            <li>Built in dense English with charts, tables, and district-level averages.</li>
+            <li>Farmers work outdoors with wet, muddy, or gloved hands under harsh sunlight.</li>
+            <li>Many rural cultivators have low text literacy but speak fluently in regional dialects.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Daily Decision Dilemma</h3>
+          <ul>
+            <li>Spraying pesticide 3 hours before unseasonal rain wastes expensive chemicals.</li>
+            <li>High wind (&gt;15 km/h) drifts spray away from the crop.</li>
+            <li>Delayed harvesting before a storm ruins mature yield.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <span>MausamVaani</span>
+      <span>Slide 2 / 5</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 3: TARGET USERS -->
+  <section class="slide">
+    <div>
+      <span class="tag">2 · Who We Serve</span>
+      <h2>120M+ Smallholder &amp; Marginal Farmers Across Rain-Fed India</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="stat">86%</div>
+          <p>of India’s cultivators are small &amp; marginal farmers.</p>
+        </div>
+        <div class="card">
+          <div class="stat">4 States</div>
+          <p>Initial focus: Andhra Pradesh, Telangana, Maharashtra &amp; Madhya Pradesh.</p>
+        </div>
+        <div class="card">
+          <div class="stat">3–5x / wk</div>
+          <p>Frequency of spray, irrigation &amp; harvest weather checks during peak season.</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top: 24px;">
+        <h3>Why Voice Comes First</h3>
+        <p>
+          Voice is not a bolt-on feature. A single 80px mic button lets a farmer ask a question hands-free in their own dialect and hear an immediate <strong>GO</strong> or <strong>WAIT</strong> decision without reading a single paragraph.
+        </p>
+      </div>
+    </div>
+    <div class="footer">
+      <span>MausamVaani</span>
+      <span>Slide 3 / 5</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 4: HOW IT WORKS & DEPENDENCIES -->
+  <section class="slide">
+    <div>
+      <span class="tag">3 · Architecture &amp; Dependencies</span>
+      <h2>Zero-Key, Resilient Voice Stack</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>End-to-End Working Prototype</h3>
+          <ul>
+            <li><strong>Frontend:</strong> Mobile-first React + Tailwind UI, Web Speech API (<code>te-IN</code>, <code>hi-IN</code>, <code>mr-IN</code>, <code>en-IN</code>), Web Audio API ambient noise detector.</li>
+            <li><strong>Backend:</strong> Python FastAPI with code-mixed agricultural NLU (normalizes <em>mirchi/mirapa</em>, <em>mandu/dawai</em>, <em>varsham/barish</em>) + gTTS audio fallback.</li>
+            <li><strong>Weather:</strong> Live Open-Meteo 12h rain, wind &amp; 3-day outlook (no API key required).</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What It Depends On (Production)</h3>
+          <ul>
+            <li><strong>Hyperlocal Weather Feeds:</strong> IMD / Skymet / village AWS grids for sub-5km accuracy.</li>
+            <li><strong>Low-Bandwidth Voice:</strong> Lightweight regional ASR + IVR toll-free fallback for feature-phone farmers.</li>
+            <li><strong>Agri-Extension Rules:</strong> Crop-stage specific spray/harvest thresholds validated with local KVKs.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <span>MausamVaani</span>
+      <span>Slide 4 / 5</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 5: LAUNCH PLAN & IMPACT -->
+  <section class="slide">
+    <div>
+      <span class="tag">4 · Launch Plan &amp; Impact</span>
+      <h2>From Guntur &amp; Warangal Pilots to 1.2M+ Households</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Phase 1 (Month 1–2)</h3>
+          <p>Pilot with 500 chili &amp; cotton farmers via FPOs in Guntur &amp; Warangal. Measure weekly voice queries and spray-delay confirmations.</p>
+        </div>
+        <div class="card">
+          <h3>Phase 2 (Month 3–6)</h3>
+          <p>Add WhatsApp voice-note bot &amp; toll-free IVR dial-in for farmers without smartphones; expand Marathi &amp; Hindi belts.</p>
+        </div>
+        <div class="card green">
+          <h3>Target Impact</h3>
+          <p><strong>20–25% reduction</strong> in wasted pesticide costs per crop cycle and higher harvest protection.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <span>MausamVaani · Ready to Demo</span>
+      <span>Slide 5 / 5</span>
+    </div>
+  </section>
+
+</body>
+</html>

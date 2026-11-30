@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Telugu', 'Noto Sans Devanagari', system-ui, sans-serif;
+    background-color: #f4f1ea;
+    color: #1c1917;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@keyframes gentle-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(21, 128, 61, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 14px rgba(21, 128, 61, 0);
+  }
+}
+
+.mic-pulse {
+  animation: gentle-pulse 2s infinite;
+}
