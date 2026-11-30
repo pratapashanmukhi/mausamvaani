@@ -252,7 +252,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col max-w-md mx-auto bg-[#F4F1EA] border-x border-[#E2DDD3] shadow-sm relative pb-28">
+    <div className="min-h-screen flex flex-col max-w-md mx-auto bg-[#F4F1EA] border-x border-[#E2DDD3] shadow-sm relative">
       {/* Top Bar: Brand + Language + Scenario */}
       <header className="bg-white border-b border-[#E2DDD3] px-4 pt-3 pb-2.5 sticky top-0 z-20">
         <div className="flex items-center justify-between gap-2">
@@ -572,8 +572,8 @@ export default function App() {
         )}
       </main>
 
-      {/* FIXED 80px BOTTOM MICROPHONE BAR */}
-      <div className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-gradient-to-t from-[#F4F1EA] via-[#F4F1EA] to-transparent pt-3 pb-3 px-4 flex flex-col items-center z-30 pointer-events-none">
+      {/* STICKY 80px BOTTOM MICROPHONE BAR */}
+      <div className="sticky bottom-0 w-full bg-gradient-to-t from-[#F4F1EA] via-[#F4F1EA] to-transparent pt-3 pb-3 px-4 flex flex-col items-center z-30 pointer-events-none">
         <button
           onClick={handleMicPress}
           disabled={isLoading}
